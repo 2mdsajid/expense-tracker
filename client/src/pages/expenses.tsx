@@ -5,6 +5,7 @@ import { categoryConfig } from "@/lib/expense-utils";
 import { expenseStorage } from "@/lib/expense-storage";
 import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 import MonthlyOverview from "@/components/monthly-overview";
 import ExpenseList from "@/components/expense-list";
 import ExpenseForm from "@/components/expense-form";
@@ -162,38 +163,46 @@ export default function ExpensesPage() {
       {/* Bottom Navigation */}
       <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 max-w-md mx-auto">
         <div className="grid grid-cols-4 py-2">
-          <Button
-            variant="ghost"
-            className="flex flex-col items-center py-2 text-primary h-auto"
-            data-testid="nav-expenses"
-          >
-            <span className="material-icons text-xl">receipt_long</span>
-            <span className="text-xs mt-1">Expenses</span>
-          </Button>
-          <Button
-            variant="ghost"
-            className="flex flex-col items-center py-2 text-gray-400 h-auto"
-            data-testid="nav-analytics"
-          >
-            <span className="material-icons text-xl">analytics</span>
-            <span className="text-xs mt-1">Analytics</span>
-          </Button>
-          <Button
-            variant="ghost"
-            className="flex flex-col items-center py-2 text-gray-400 h-auto"
-            data-testid="nav-budgets"
-          >
-            <span className="material-icons text-xl">savings</span>
-            <span className="text-xs mt-1">Budgets</span>
-          </Button>
-          <Button
-            variant="ghost"
-            className="flex flex-col items-center py-2 text-gray-400 h-auto"
-            data-testid="nav-settings"
-          >
-            <span className="material-icons text-xl">settings</span>
-            <span className="text-xs mt-1">Settings</span>
-          </Button>
+          <Link href="/">
+            <Button
+              variant="ghost"
+              className="flex flex-col items-center py-2 text-primary h-auto w-full"
+              data-testid="nav-expenses"
+            >
+              <span className="material-icons text-xl">receipt_long</span>
+              <span className="text-xs mt-1">Expenses</span>
+            </Button>
+          </Link>
+          <Link href="/analytics">
+            <Button
+              variant="ghost"
+              className="flex flex-col items-center py-2 text-gray-400 h-auto w-full"
+              data-testid="nav-analytics"
+            >
+              <span className="material-icons text-xl">analytics</span>
+              <span className="text-xs mt-1">Analytics</span>
+            </Button>
+          </Link>
+          <Link href="/budgets">
+            <Button
+              variant="ghost"
+              className="flex flex-col items-center py-2 text-gray-400 h-auto w-full"
+              data-testid="nav-budgets"
+            >
+              <span className="material-icons text-xl">savings</span>
+              <span className="text-xs mt-1">Budgets</span>
+            </Button>
+          </Link>
+          <Link href="/settings">
+            <Button
+              variant="ghost"
+              className="flex flex-col items-center py-2 text-gray-400 h-auto w-full"
+              data-testid="nav-settings"
+            >
+              <span className="material-icons text-xl">settings</span>
+              <span className="text-xs mt-1">Settings</span>
+            </Button>
+          </Link>
         </div>
       </nav>
     </div>
