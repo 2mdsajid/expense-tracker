@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 98%);
+  --foreground: hsl(210 25% 7.8431%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(210 25% 7.8431%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210 25% 7.8431%);
+  --primary: hsl(207 88% 46%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(129 34% 42%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --accent: hsl(16 89% 61%);
+  --accent-foreground: hsl(0 0% 100%);
+  --muted: hsl(240 1.9608% 90%);
+  --muted-foreground: hsl(210 25% 7.8431%);
+  --destructive: hsl(356.3033 90.5579% 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(201.4286 30.4348% 90.9804%);
+  --input: hsl(200 23.0769% 97.4510%);
+  --ring: hsl(207 88% 46%);
+  --chart-1: hsl(207 88% 46%);
+  --chart-2: hsl(129 34% 42%);
+  --chart-3: hsl(16 89% 61%);
+  --chart-4: hsl(267 57% 52%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --surface: hsl(0 0% 100%);
+  --surface-foreground: hsl(210 25% 7.8431%);
+  --font-roboto: 'Roboto', sans-serif;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(200 6.6667% 91.1765%);
+  --card: hsl(228 9.8039% 10%);
+  --card-foreground: hsl(0 0% 85.0980%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(200 6.6667% 91.1765%);
+  --primary: hsl(207 88% 46%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(129 34% 42%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --accent: hsl(16 89% 61%);
+  --accent-foreground: hsl(0 0% 100%);
+  --muted: hsl(0 0% 9.4118%);
+  --muted-foreground: hsl(210 3.3898% 46.2745%);
+  --destructive: hsl(356.3033 90.5579% 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(210 5.2632% 14.9020%);
+  --input: hsl(207.6923 27.6596% 18.4314%);
+  --ring: hsl(207 88% 46%);
+  --surface: hsl(228 9.8039% 10%);
+  --surface-foreground: hsl(0 0% 85.0980%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-[var(--font-roboto)] antialiased;
+  }
+}
+
+@layer components {
+  .card-shadow {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .fab-shadow {
+    box-shadow: 0 6px 20px rgba(25, 118, 210, 0.3);
+  }
+
+  .expense-item:active {
+    transform: scale(0.98);
+    transition: transform 0.1s;
+  }
+
+  .material-icons {
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .text-primary {
+    color: hsl(207 88% 46%);
+  }
+  
+  .text-secondary {
+    color: hsl(129 34% 42%);
+  }
+  
+  .text-accent {
+    color: hsl(16 89% 61%);
+  }
+  
+  .bg-primary {
+    background-color: hsl(207 88% 46%);
+  }
+  
+  .bg-secondary {
+    background-color: hsl(129 34% 42%);
+  }
+  
+  .bg-accent {
+    background-color: hsl(16 89% 61%);
+  }
+  
+  .bg-surface {
+    background-color: hsl(var(--surface));
+  }
+}
