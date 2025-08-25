@@ -64,21 +64,10 @@ Currently operates without authentication - designed as a personal expense track
 - **Icons**: Material Icons for consistent iconography
 - **Fonts**: Google Fonts (Roboto) for typography
 
-### Data and State Management
-- **Database**: PostgreSQL with Neon serverless database hosting
-- **ORM**: Drizzle ORM for type-safe database operations
-- **State Management**: TanStack React Query for server state and caching
-- **Validation**: Zod for schema validation and drizzle-zod for ORM integration
-
 ### Development and Deployment
 - **Development**: Replit environment with custom Vite plugins for development experience
 - **Session Management**: Connect-pg-simple for PostgreSQL session storage (configured but not actively used)
 - **Date Handling**: date-fns for date manipulation and formatting
 - **Utilities**: clsx and tailwind-merge for conditional styling, nanoid for ID generation
-
-### External Services
-- **Database Hosting**: Neon serverless PostgreSQL for production data storage
-- **Development Platform**: Replit for development and deployment environment
-- **CDN Services**: Google Fonts and Google Material Icons for web font and icon delivery
 
 The application is designed to gracefully handle service unavailability by falling back to localStorage for core functionality, ensuring users can continue tracking expenses even when external services are unreachable.
